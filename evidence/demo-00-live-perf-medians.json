@@ -1,0 +1,455 @@
+{
+  "generatedAt": "2026-12-11T18:46:33.370Z",
+  "lighthouseVersion": "12.6.1",
+  "chromeFlagNote": "--headless=new --disable-gpu (desktop WebGL fallback documented)",
+  "groups": [
+    {
+      "key": "home_desktop",
+      "url": "https://quadvexa.com/",
+      "formFactor": "desktop",
+      "runs": [
+        100,
+        100,
+        100
+      ],
+      "medianPerf": 100,
+      "medianA11y": 100,
+      "medianBp": 100,
+      "medianSeo": 100,
+      "medianFcpMs": 407,
+      "medianLcpMs": 407,
+      "medianTbtMs": 0,
+      "medianCls": 0,
+      "samples": [
+        {
+          "run": 1,
+          "perf": 100,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 412,
+          "lcpMs": 412,
+          "tbtMs": 0,
+          "cls": 0,
+          "siMs": 542
+        },
+        {
+          "run": 2,
+          "perf": 100,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 407,
+          "lcpMs": 407,
+          "tbtMs": 0,
+          "cls": 0,
+          "siMs": 504
+        },
+        {
+          "run": 3,
+          "perf": 100,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 406,
+          "lcpMs": 406,
+          "tbtMs": 0,
+          "cls": 0,
+          "siMs": 457
+        }
+      ]
+    },
+    {
+      "key": "home_mobile",
+      "url": "https://quadvexa.com/",
+      "formFactor": "mobile",
+      "runs": [
+        98,
+        99,
+        98
+      ],
+      "medianPerf": 98,
+      "medianA11y": 100,
+      "medianBp": 100,
+      "medianSeo": 100,
+      "medianFcpMs": 1737,
+      "medianLcpMs": 1737,
+      "medianTbtMs": 44,
+      "medianCls": 0,
+      "samples": [
+        {
+          "run": 1,
+          "perf": 98,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 1702,
+          "lcpMs": 1702,
+          "tbtMs": 123,
+          "cls": 0,
+          "siMs": 1702
+        },
+        {
+          "run": 2,
+          "perf": 99,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 1737,
+          "lcpMs": 1737,
+          "tbtMs": 44,
+          "cls": 0,
+          "siMs": 1737
+        },
+        {
+          "run": 3,
+          "perf": 98,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 1855,
+          "lcpMs": 1855,
+          "tbtMs": 42,
+          "cls": 0,
+          "siMs": 1855
+        }
+      ]
+    },
+    {
+      "key": "internships_desktop",
+      "url": "https://quadvexa.com/internships",
+      "formFactor": "desktop",
+      "runs": [
+        99,
+        100,
+        100
+      ],
+      "medianPerf": 100,
+      "medianA11y": 100,
+      "medianBp": 100,
+      "medianSeo": 100,
+      "medianFcpMs": 424,
+      "medianLcpMs": 464,
+      "medianTbtMs": 0,
+      "medianCls": 0,
+      "samples": [
+        {
+          "run": 1,
+          "perf": 99,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 433,
+          "lcpMs": 473,
+          "tbtMs": 0,
+          "cls": 0,
+          "siMs": 1226
+        },
+        {
+          "run": 2,
+          "perf": 100,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 424,
+          "lcpMs": 464,
+          "tbtMs": 0,
+          "cls": 0,
+          "siMs": 608
+        },
+        {
+          "run": 3,
+          "perf": 100,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 423,
+          "lcpMs": 463,
+          "tbtMs": 0,
+          "cls": 0,
+          "siMs": 579
+        }
+      ]
+    },
+    {
+      "key": "internships_mobile",
+      "url": "https://quadvexa.com/internships",
+      "formFactor": "mobile",
+      "runs": [
+        98,
+        97,
+        97
+      ],
+      "medianPerf": 97,
+      "medianA11y": 100,
+      "medianBp": 100,
+      "medianSeo": 100,
+      "medianFcpMs": 1695,
+      "medianLcpMs": 1726,
+      "medianTbtMs": 156,
+      "medianCls": 0,
+      "samples": [
+        {
+          "run": 1,
+          "perf": 98,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 1697,
+          "lcpMs": 1726,
+          "tbtMs": 92,
+          "cls": 0,
+          "siMs": 1697
+        },
+        {
+          "run": 2,
+          "perf": 97,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 1692,
+          "lcpMs": 1731,
+          "tbtMs": 158,
+          "cls": 0,
+          "siMs": 1692
+        },
+        {
+          "run": 3,
+          "perf": 97,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 1695,
+          "lcpMs": 1725,
+          "tbtMs": 156,
+          "cls": 0,
+          "siMs": 1695
+        }
+      ]
+    },
+    {
+      "key": "webdev_mobile",
+      "url": "https://quadvexa.com/services/website-development",
+      "formFactor": "mobile",
+      "runs": [
+        98,
+        99,
+        99
+      ],
+      "medianPerf": 99,
+      "medianA11y": 100,
+      "medianBp": 100,
+      "medianSeo": 100,
+      "medianFcpMs": 1702,
+      "medianLcpMs": 1702,
+      "medianTbtMs": 72,
+      "medianCls": 0,
+      "samples": [
+        {
+          "run": 1,
+          "perf": 98,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 1705,
+          "lcpMs": 1705,
+          "tbtMs": 72,
+          "cls": 0,
+          "siMs": 2788
+        },
+        {
+          "run": 2,
+          "perf": 99,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 1702,
+          "lcpMs": 1702,
+          "tbtMs": 74,
+          "cls": 0,
+          "siMs": 1702
+        },
+        {
+          "run": 3,
+          "perf": 99,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 1702,
+          "lcpMs": 1702,
+          "tbtMs": 40,
+          "cls": 0,
+          "siMs": 1702
+        }
+      ]
+    },
+    {
+      "key": "contact_mobile",
+      "url": "https://quadvexa.com/contact",
+      "formFactor": "mobile",
+      "runs": [
+        99,
+        99,
+        99
+      ],
+      "medianPerf": 99,
+      "medianA11y": 100,
+      "medianBp": 100,
+      "medianSeo": 100,
+      "medianFcpMs": 1742,
+      "medianLcpMs": 1742,
+      "medianTbtMs": 35,
+      "medianCls": 0,
+      "samples": [
+        {
+          "run": 1,
+          "perf": 99,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 1695,
+          "lcpMs": 1695,
+          "tbtMs": 35,
+          "cls": 0,
+          "siMs": 1695
+        },
+        {
+          "run": 2,
+          "perf": 99,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 1781,
+          "lcpMs": 1781,
+          "tbtMs": 33,
+          "cls": 0,
+          "siMs": 1781
+        },
+        {
+          "run": 3,
+          "perf": 99,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 1742,
+          "lcpMs": 1742,
+          "tbtMs": 51,
+          "cls": 0,
+          "siMs": 1742
+        }
+      ]
+    },
+    {
+      "key": "careers_desktop",
+      "url": "https://career.quadvexa.com/",
+      "formFactor": "desktop",
+      "runs": [
+        100,
+        100,
+        100
+      ],
+      "medianPerf": 100,
+      "medianA11y": 100,
+      "medianBp": 100,
+      "medianSeo": 100,
+      "medianFcpMs": 370,
+      "medianLcpMs": 446,
+      "medianTbtMs": 0,
+      "medianCls": 0,
+      "samples": [
+        {
+          "run": 1,
+          "perf": 100,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 370,
+          "lcpMs": 450,
+          "tbtMs": 0,
+          "cls": 0,
+          "siMs": 491
+        },
+        {
+          "run": 2,
+          "perf": 100,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 376,
+          "lcpMs": 444,
+          "tbtMs": 0,
+          "cls": 0,
+          "siMs": 521
+        },
+        {
+          "run": 3,
+          "perf": 100,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 366,
+          "lcpMs": 446,
+          "tbtMs": 0,
+          "cls": 0,
+          "siMs": 494
+        }
+      ]
+    },
+    {
+      "key": "careers_mobile",
+      "url": "https://career.quadvexa.com/",
+      "formFactor": "mobile",
+      "runs": [
+        99,
+        99,
+        99
+      ],
+      "medianPerf": 99,
+      "medianA11y": 100,
+      "medianBp": 100,
+      "medianSeo": 100,
+      "medianFcpMs": 1438,
+      "medianLcpMs": 1997,
+      "medianTbtMs": 29,
+      "medianCls": 0,
+      "samples": [
+        {
+          "run": 1,
+          "perf": 99,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 1397,
+          "lcpMs": 1997,
+          "tbtMs": 45,
+          "cls": 0,
+          "siMs": 1406
+        },
+        {
+          "run": 2,
+          "perf": 99,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 1445,
+          "lcpMs": 1997,
+          "tbtMs": 29,
+          "cls": 0,
+          "siMs": 1445
+        },
+        {
+          "run": 3,
+          "perf": 99,
+          "a11y": 100,
+          "bp": 100,
+          "seo": 100,
+          "fcpMs": 1438,
+          "lcpMs": 1991,
+          "tbtMs": 23,
+          "cls": 0,
+          "siMs": 1438
+        }
+      ]
+    }
+  ]
+}

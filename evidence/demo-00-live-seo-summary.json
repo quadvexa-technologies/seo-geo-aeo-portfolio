@@ -1,0 +1,282 @@
+{
+  "generatedAt": "2026-12-11T18:46:16.215Z",
+  "lighthouseVersion": "12.6.1",
+  "indexableCount": 27,
+  "indexable100Count": 27,
+  "routes": [
+    {
+      "url": "https://quadvexa.com/",
+      "kind": "indexable_main",
+      "httpStatus": 200,
+      "metaRobots": "index, follow",
+      "canonical": "https://quadvexa.com/",
+      "seoScore": 100,
+      "failedWeightedAudits": []
+    },
+    {
+      "url": "https://quadvexa.com/about",
+      "kind": "indexable_main",
+      "httpStatus": 200,
+      "metaRobots": "index, follow",
+      "canonical": "https://quadvexa.com/about",
+      "seoScore": 100,
+      "failedWeightedAudits": []
+    },
+    {
+      "url": "https://quadvexa.com/services",
+      "kind": "indexable_main",
+      "httpStatus": 200,
+      "metaRobots": "index, follow",
+      "canonical": "https://quadvexa.com/services",
+      "seoScore": 100,
+      "failedWeightedAudits": []
+    },
+    {
+      "url": "https://quadvexa.com/projects",
+      "kind": "indexable_main",
+      "httpStatus": 200,
+      "metaRobots": "index, follow",
+      "canonical": "https://quadvexa.com/projects",
+      "seoScore": 100,
+      "failedWeightedAudits": []
+    },
+    {
+      "url": "https://quadvexa.com/ai-solutions",
+      "kind": "indexable_main",
+      "httpStatus": 200,
+      "metaRobots": "index, follow",
+      "canonical": "https://quadvexa.com/ai-solutions",
+      "seoScore": 100,
+      "failedWeightedAudits": []
+    },
+    {
+      "url": "https://quadvexa.com/contact",
+      "kind": "indexable_main",
+      "httpStatus": 200,
+      "metaRobots": "index, follow",
+      "canonical": "https://quadvexa.com/contact",
+      "seoScore": 100,
+      "failedWeightedAudits": []
+    },
+    {
+      "url": "https://quadvexa.com/internships",
+      "kind": "indexable_main",
+      "httpStatus": 200,
+      "metaRobots": "index, follow",
+      "canonical": "https://quadvexa.com/internships",
+      "seoScore": 100,
+      "failedWeightedAudits": []
+    },
+    {
+      "url": "https://quadvexa.com/privacy",
+      "kind": "indexable_main",
+      "httpStatus": 200,
+      "metaRobots": "index, follow",
+      "canonical": "https://quadvexa.com/privacy",
+      "seoScore": 100,
+      "failedWeightedAudits": []
+    },
+    {
+      "url": "https://quadvexa.com/terms",
+      "kind": "indexable_main",
+      "httpStatus": 200,
+      "metaRobots": "index, follow",
+      "canonical": "https://quadvexa.com/terms",
+      "seoScore": 100,
+      "failedWeightedAudits": []
+    },
+    {
+      "url": "https://quadvexa.com/services/custom-software",
+      "kind": "indexable_main",
+      "httpStatus": 200,
+      "metaRobots": "index, follow",
+      "canonical": "https://quadvexa.com/services/custom-software",
+      "seoScore": 100,
+      "failedWeightedAudits": []
+    },
+    {
+      "url": "https://quadvexa.com/services/website-development",
+      "kind": "indexable_main",
+      "httpStatus": 200,
+      "metaRobots": "index, follow",
+      "canonical": "https://quadvexa.com/services/website-development",
+      "seoScore": 100,
+      "failedWeightedAudits": []
+    },
+    {
+      "url": "https://quadvexa.com/services/web-applications",
+      "kind": "indexable_main",
+      "httpStatus": 200,
+      "metaRobots": "index, follow",
+      "canonical": "https://quadvexa.com/services/web-applications",
+      "seoScore": 100,
+      "failedWeightedAudits": []
+    },
+    {
+      "url": "https://quadvexa.com/services/mobile-applications",
+      "kind": "indexable_main",
+      "httpStatus": 200,
+      "metaRobots": "index, follow",
+      "canonical": "https://quadvexa.com/services/mobile-applications",
+      "seoScore": 100,
+      "failedWeightedAudits": []
+    },
+    {
+      "url": "https://quadvexa.com/services/ai-integration",
+      "kind": "indexable_main",
+      "httpStatus": 200,
+      "metaRobots": "index, follow",
+      "canonical": "https://quadvexa.com/services/ai-integration",
+      "seoScore": 100,
+      "failedWeightedAudits": []
+    },
+    {
+      "url": "https://quadvexa.com/services/chatbots",
+      "kind": "indexable_main",
+      "httpStatus": 200,
+      "metaRobots": "index, follow",
+      "canonical": "https://quadvexa.com/services/chatbots",
+      "seoScore": 100,
+      "failedWeightedAudits": []
+    },
+    {
+      "url": "https://quadvexa.com/services/business-automation",
+      "kind": "indexable_main",
+      "httpStatus": 200,
+      "metaRobots": "index, follow",
+      "canonical": "https://quadvexa.com/services/business-automation",
+      "seoScore": 100,
+      "failedWeightedAudits": []
+    },
+    {
+      "url": "https://quadvexa.com/services/school-management",
+      "kind": "indexable_main",
+      "httpStatus": 200,
+      "metaRobots": "index, follow",
+      "canonical": "https://quadvexa.com/services/school-management",
+      "seoScore": 100,
+      "failedWeightedAudits": []
+    },
+    {
+      "url": "https://quadvexa.com/services/inventory-retail",
+      "kind": "indexable_main",
+      "httpStatus": 200,
+      "metaRobots": "index, follow",
+      "canonical": "https://quadvexa.com/services/inventory-retail",
+      "seoScore": 100,
+      "failedWeightedAudits": []
+    },
+    {
+      "url": "https://quadvexa.com/services/gym-management",
+      "kind": "indexable_main",
+      "httpStatus": 200,
+      "metaRobots": "index, follow",
+      "canonical": "https://quadvexa.com/services/gym-management",
+      "seoScore": 100,
+      "failedWeightedAudits": []
+    },
+    {
+      "url": "https://quadvexa.com/services/api-backend",
+      "kind": "indexable_main",
+      "httpStatus": 200,
+      "metaRobots": "index, follow",
+      "canonical": "https://quadvexa.com/services/api-backend",
+      "seoScore": 100,
+      "failedWeightedAudits": []
+    },
+    {
+      "url": "https://quadvexa.com/services/ui-ux-design",
+      "kind": "indexable_main",
+      "httpStatus": 200,
+      "metaRobots": "index, follow",
+      "canonical": "https://quadvexa.com/services/ui-ux-design",
+      "seoScore": 100,
+      "failedWeightedAudits": []
+    },
+    {
+      "url": "https://quadvexa.com/services/quality-assurance",
+      "kind": "indexable_main",
+      "httpStatus": 200,
+      "metaRobots": "index, follow",
+      "canonical": "https://quadvexa.com/services/quality-assurance",
+      "seoScore": 100,
+      "failedWeightedAudits": []
+    },
+    {
+      "url": "https://quadvexa.com/services/consulting-training",
+      "kind": "indexable_main",
+      "httpStatus": 200,
+      "metaRobots": "index, follow",
+      "canonical": "https://quadvexa.com/services/consulting-training",
+      "seoScore": 100,
+      "failedWeightedAudits": []
+    },
+    {
+      "url": "https://quadvexa.com/projects/quadvexa-ai-assistant",
+      "kind": "indexable_main",
+      "httpStatus": 200,
+      "metaRobots": "index, follow",
+      "canonical": "https://quadvexa.com/projects/quadvexa-ai-assistant",
+      "seoScore": 100,
+      "failedWeightedAudits": []
+    },
+    {
+      "url": "https://quadvexa.com/projects/education-management-concept",
+      "kind": "indexable_main",
+      "httpStatus": 200,
+      "metaRobots": "index, follow",
+      "canonical": "https://quadvexa.com/projects/education-management-concept",
+      "seoScore": 100,
+      "failedWeightedAudits": []
+    },
+    {
+      "url": "https://quadvexa.com/projects/business-operations-concept",
+      "kind": "indexable_main",
+      "httpStatus": 200,
+      "metaRobots": "index, follow",
+      "canonical": "https://quadvexa.com/projects/business-operations-concept",
+      "seoScore": 100,
+      "failedWeightedAudits": []
+    },
+    {
+      "url": "https://career.quadvexa.com/",
+      "kind": "indexable_career",
+      "httpStatus": 200,
+      "metaRobots": "index, follow",
+      "canonical": "https://career.quadvexa.com/",
+      "seoScore": 100,
+      "failedWeightedAudits": []
+    },
+    {
+      "url": "https://quadvexa.com/digital-card",
+      "kind": "noindex_control",
+      "httpStatus": 200,
+      "metaRobots": "noindex, follow",
+      "canonical": null,
+      "seoScore": 66,
+      "failedWeightedAudits": [
+        "is-crawlable"
+      ]
+    },
+    {
+      "url": "https://quadvexa.com/nonexistent-check-404",
+      "kind": "status_404_control",
+      "httpStatus": 404,
+      "metaRobots": "noindex, follow",
+      "canonical": null,
+      "seoScore": null,
+      "failedWeightedAudits": [
+        "is-crawlable",
+        "document-title",
+        "meta-description",
+        "http-status-code",
+        "link-text",
+        "crawlable-anchors",
+        "robots-txt",
+        "image-alt",
+        "hreflang",
+        "canonical"
+      ]
+    }
+  ]
+}
