@@ -38,6 +38,22 @@ Search engines (`Google`, `Bing`) and AI answer systems (`ChatGPT Search`, `Perp
 
 ---
 
-## 4. Next Step for Prospective Customers
+## 4. Verified Public GitHub Repositories
+
+All seven sanitized public repositories under [`https://github.com/quadvexa-technologies`](https://github.com/quadvexa-technologies) are live, tagged (`portfolio-v1.0.0`), and verified via GitHub Actions CI:
+
+| Track | Repository URL | Tagged Commit (`portfolio-v1.0.0`) | CI Status |
+|---|---|---|---|
+| **`DEMO-00` + Portal** | [`https://github.com/quadvexa-technologies/seo-geo-aeo-portfolio`](https://github.com/quadvexa-technologies/seo-geo-aeo-portfolio) | `ad6abbf6c8c4c8ce8b13657235eb0b0f551d35a5` | Verified (`success`) |
+| **`DEMO-01`** *(WordPress)* | [`https://github.com/quadvexa-technologies/seo-demo-wordpress`](https://github.com/quadvexa-technologies/seo-demo-wordpress) | `28938b525b3c8f10126166169f35ab5cb7bd8714` | Verified (`success`) |
+| **`DEMO-02`** *(WooCommerce)* | [`https://github.com/quadvexa-technologies/seo-demo-woocommerce`](https://github.com/quadvexa-technologies/seo-demo-woocommerce) | `76683e04e01acbf80cc24b522fb7e4b020acdeb3` | Verified (`success`) |
+| **`DEMO-03`** *(Shopify)* | [`https://github.com/quadvexa-technologies/seo-demo-shopify`](https://github.com/quadvexa-technologies/seo-demo-shopify) | `05e8b8b35ce5800f086c8f98e2a159f472a7c257` | Verified (`success`) |
+| **`DEMO-04`** *(Next.js)* | [`https://github.com/quadvexa-technologies/seo-demo-nextjs`](https://github.com/quadvexa-technologies/seo-demo-nextjs) | `926896e937cc002aaf109a26fecdb175977fb94c` | Verified (`success`) |
+| **`DEMO-05`** *(Hosted Builders)* | [`https://github.com/quadvexa-technologies/seo-demo-hosted-builders`](https://github.com/quadvexa-technologies/seo-demo-hosted-builders) | `7160761c1556985e201639d7d357c37939be33ae` | Verified (`success`) |
+| **`DEMO-06`** *(FastAPI Directory)* | [`https://github.com/quadvexa-technologies/seo-demo-fastapi-directory`](https://github.com/quadvexa-technologies/seo-demo-fastapi-directory) | `2cdb65d242b86f28e91040815103f17b528c6e94` | Verified (`success`) |
+
+---
+
+## 5. Next Step for Prospective Customers
 Ready for an honest, engineering-led technical SEO, GEO & AEO audit on **WordPress, WooCommerce, Shopify, Next.js, React/Vite, Custom Python/Node apps, or Hosted Builders**?
 - Contact Quadvexa directly: [`https://quadvexa.com/contact`](https://quadvexa.com/contact)
